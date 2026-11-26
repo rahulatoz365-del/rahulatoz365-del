@@ -1,13 +1,64 @@
-# 💫 About Me:
-**🔧 I'm currently working on**<br>- Full-stack web applications with modern tech stacks (MERN, Next.js, Spring Boot)<br>- AI-powered solutions and machine learning projects<br>- Scalable backend systems and cloud-ready applications<br><br>**👥 I'm looking to collaborate on**<br>- Open-source projects in React, TypeScript, and Java ecosystems<br>- AI/ML initiatives with real-world applications<br>- Full-stack development focused on performance and user experience<br><br>**🌱 I'm currently learning**<br>- Deep learning and neural networks<br>- Enterprise-level Java architecture and microservices<br>- Cloud-native development and containerization<br><br>**💬 Ask me about**<br>- Building robust e-commerce platforms with secure payments<br>- Creating Chrome extensions and browser automation tools<br>- Designing analytics dashboards and URL management systems<br>- Crafting responsive UIs with Tailwind CSS<br><br>**Tech Stack:** TypeScript • React • Next.js • Java • Spring Boot • Python • MongoDB • PostgreSQL • Tailwind CSS • Machine Learning
+# Rahul Singh
 
+**Backend & Systems Engineer** · `Java` · `C23` · `Rust` · `AI Infrastructure`
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rahulsinghrishu) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/stack_overload) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rahulsingh8927072@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rahulsinghrishu)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/stack_overload)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rahulsingh8927072@gmail.com)
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=rahulatoz365-del&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=rahulatoz365-del&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rahulatoz365-del&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+---
+
+### Focus Areas
+
+* **High-Concurrency Backend Systems:** Designing fault-tolerant APIs, traffic-shaping primitives, and clean Low-Level Design (LLD) architectures in **Java 21/25 & Spring Boot**.
+* **Systems Programming & OS Internals:** Building close to the metal in **C23** and **Rust**—custom memory allocation, POSIX process lifecycles, and fast CLI tooling on Linux.
+* **Production AI Infrastructure:** Engineering the systems layer behind LLMs—token-aware gateways, streaming pipelines, hybrid retrieval (`PostgreSQL` + `pgvector`), observability, and inference internals.
+* **Benchmark-Driven Engineering:** Validating throughput, tail latency, and memory behavior with **Grafana k6**, **OpenTelemetry**, and Linux profiling tools.
+
+---
+
+### Selected Engineering Work
+
+| Project | Stack | Engineering Highlights |
+| :--- | :--- | :--- |
+| **[memory-allocator](https://github.com/rahulatoz365-del/memory-allocator)** | `C23` · `POSIX` | Thread-safe custom heap allocator implementing `malloc`, `free`, `calloc`, and `realloc` over `sbrk()` with `LD_PRELOAD` drop-in support. |
+| **[Rate-Limiter](https://github.com/rahulatoz365-del/Rate-Limiter)** | `Java 25` · `Spring Boot` · `k6` | High-concurrency rate limiter with pluggable Token Bucket & Sliding Window Log strategies; load-tested to 500 concurrent VUs with Grafana k6. |
+| **[C-Shell](https://github.com/rahulatoz365-del/C-Shell)** | `C` · `Linux` | Minimalist Unix shell built directly on POSIX syscalls (`fork`, `exec`, process lifecycle & signal handling). |
+| **[Url-shortener](https://github.com/rahulatoz365-del/Url-shortener)** | `Java 21` · `Spring Boot` · `Docker` | Authenticated URL shortening service with JWT / OAuth 2.0, custom aliases, click analytics, and containerized deployment. |
+| **[email-reply](https://github.com/rahulatoz365-del/email-reply)** | `Java 21` · `WebClient` · `OpenRouter` | Non-blocking Spring Boot backend integrating LLM inference via OpenRouter with Dockerized REST endpoints. |
+| **[LLD](https://github.com/rahulatoz365-del/LLD)** & **[rust-practice](https://github.com/rahulatoz365-del/rust-practice)** | `Java` · `Rust` | Production design patterns / object-oriented LLD implementations in Java alongside ongoing systems programming drills in Rust. |
+
+---
+
+### Core Stack
+
+**Languages**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C23](https://img.shields.io/badge/C23-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Backend, Data & AI Infra**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+
+**Systems & DevOps**  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+---
+
+### GitHub Activity
+
+<p align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=rahulatoz365-del&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rahulatoz365-del&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=html,css,jupyter%20notebook" height="165" />
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=rahulatoz365-del&theme=tokyonight&hide_border=false" height="165" />
+</p>
